@@ -1,0 +1,19 @@
+{
+  "name": "skillscan",
+  "version": "1.0.0",
+  "description": "YARA-based CLI scanner for ClawdHub SKILL.md files detecting credential steal, exfil, and perms issues",
+  "main": "index.js",
+  "bin": {
+    "skillscan": "bin/skillscan.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["yara", "scanner", "security", "clawdhub"],
+  "author": "OpenClaw Agent",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
